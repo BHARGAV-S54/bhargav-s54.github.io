@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Sanaboyina Bhargav</h1>
 <h3 align="center">Hackathon-ready developer passionate about AI, Blockchain and dapps</h3>
 
-- 🔭 I’m currently working on **student admission in university**
+- 🔭 I’m currently working on **Project:student admission in university**
 
 - 🌱 I’m currently learning **blockchains,backend**
 
